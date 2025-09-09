@@ -1,0 +1,9 @@
+fastapi==0.95.2
+uvicorn==0.22.0
+sqlalchemy==1.4.47
+pydantic==1.10.7
+jsonschema==4.17.3
+pytest==7.3.1
+httpx==0.24.0
+typing_extensions==4.7.1
+PyYAML==6.0
